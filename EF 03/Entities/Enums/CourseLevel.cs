@@ -1,0 +1,20 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace EF_03.Entities.Enums
+{
+    
+        namespace OnlineLearningPlatform.Entities.Enums
+    {
+        public enum CourseLevel
+        {
+            Beginner,
+            Intermediate,
+            Advanced
+        }
+    }
+}
+
